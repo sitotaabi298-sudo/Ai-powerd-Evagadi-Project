@@ -12,7 +12,7 @@ export const db = mysql.createPool({
   host: process.env.DB_HOST || "localhost",
   port: process.env.DB_PORT || 3306,
   user: process.env.DB_USER || "root",
-  // Double-check your .env: usually this variable is DB_PASSWORD, not DB_PASS
+  // Double-check your .env: usually this variable is DB_PASSWORD, 
   password: process.env.DB_PASS || "", 
   database: process.env.DB_NAME || "evangadi_forum",
   waitForConnections: true,
